@@ -1,0 +1,15 @@
+[project]
+name = "back"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.168.5",
+    "httpx>=0.29.0",
+    "openpyxl>=3.1.5",
+    "sqlmodel>=0.0.53",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
